@@ -24,9 +24,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: f4a2ca705da9c9662c925702fd41d4f5fc494785
+source-git-commit: 8bff0f338f32aec1065ec258e1507078631600dd
 workflow-type: tm+mt
-source-wordcount: '607'
+source-wordcount: '593'
 ht-degree: 22%
 ---
 # Panoramica della Guida introduttiva
@@ -48,10 +48,6 @@ Scopri come utilizzare [Creare una copia](../sign-beginner-tutorials/create-a-co
 >[!TAB Modifica di un documento dopo l&#39;invio]
 
 Scopri come [modificare un documento](../sign-beginner-tutorials/manage-and-track.md) già inviato per la firma.
-
->[!TAB Gestire e tenere traccia degli accordi]
-
-Scopri come [gestire e tenere traccia degli accordi](../sign-beginner-tutorials/manage-and-track.md) inviati per la firma.
 
 >[!ENDTABS]
 
@@ -183,6 +179,8 @@ Scopri come [gestire e tenere traccia degli accordi](../sign-beginner-tutorials/
     Scopri come utilizzare Crea una copia per duplicare un accordo esistente
     <br>
     </td>
+  </tr>
+  <tr>
     <td>
      <a href="edit.md">
       <img alt="Modifica documenti e modelli prima dell’invio" src="../assets/edit.png" />
