@@ -24,9 +24,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 99800d36a3515a93bff9867ace5d0f64505c5efd
+source-git-commit: 8bff0f338f32aec1065ec258e1507078631600dd
 workflow-type: tm+mt
-source-wordcount: '583'
+source-wordcount: '593'
 ht-degree: 22%
 ---
 # Panoramica della Guida introduttiva
@@ -37,6 +37,10 @@ Scopri come inviare, firmare e monitorare i documenti con queste brevi esercitaz
 
 >[!BEGINTABS]
 
+>[!TAB Modificare documenti e modelli prima dell&#39;invio]
+
+Scopri come [modificare testo, immagini e modelli prima di inviarli](edit.md) direttamente in Acrobat Sign.
+
 >[!TAB Quando utilizzare Crea una copia]
 
 Scopri come utilizzare [Creare una copia](../sign-beginner-tutorials/create-a-copy.md) per duplicare un accordo esistente. Puoi regolare ciò che deve essere modificato e inviarlo di nuovo in pochi secondi. Nessuna ricostruzione da zero.
@@ -44,14 +48,6 @@ Scopri come utilizzare [Creare una copia](../sign-beginner-tutorials/create-a-co
 >[!TAB Modifica di un documento dopo l&#39;invio]
 
 Scopri come [modificare un documento](../sign-beginner-tutorials/manage-and-track.md) già inviato per la firma.
-
->[!TAB Gestire e tenere traccia degli accordi]
-
-Scopri come [gestire e tenere traccia degli accordi](../sign-beginner-tutorials/manage-and-track.md) inviati per la firma.
-
->[!TAB Firmare elettronicamente un documento]
-
-Scopri quanto è facile [firmare](../sign-beginner-tutorials/electronically-sign-a-document.md) un documento che ti viene inviato con Acrobat Sign.
 
 >[!ENDTABS]
 
@@ -183,6 +179,33 @@ Scopri quanto è facile [firmare](../sign-beginner-tutorials/electronically-sign
     Scopri come utilizzare Crea una copia per duplicare un accordo esistente
     <br>
     </td>
+  </tr>
+  <tr>
+    <td>
+     <a href="edit.md">
+      <img alt="Modifica documenti e modelli prima dell’invio" src="../assets/edit.png" />
+    </a>
+    <div>
+    <a href="edit.md"><strong>Modificare documenti e modelli prima dell'invio</strong></a>
+    </div>
+    Scopri come modificare testo, immagini e modelli prima dell’invio
+    <br>
+    </td>
+     <td>
+    <img alt="Spaziatore" src="../assets/Grayspacer.png" />
+    <div>
+    <br>
+  </td>
+  <td>
+    <img alt="Spaziatore" src="../assets/Grayspacer.png" />
+    <div>
+    <br>
+  </td>
+  <td>
+    <img alt="Spaziatore" src="../assets/Grayspacer.png" />
+    <div>
+    <br>
+  </td>
 </tr>
 </table>
 
