@@ -17,4 +17,4 @@ Le modifiche dell’ultimo minuto fanno parte di ogni flusso di lavoro. In quest
 >
 >La modifica dei documenti deve essere abilitata dall&#39;amministratore. Ulteriori dettagli sono disponibili [qui](https://helpx.adobe.com/it/sign/web/settings-configuration/send-settings/edit-agreement.html).
 
->[!VIDEO](https://video.tv.adobe.com/v/3508107?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508113?captions=ita&quality=12&learn=on&hidetitle=true)
