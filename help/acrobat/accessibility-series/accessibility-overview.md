@@ -30,7 +30,7 @@ ht-degree: 0%
 
 # Panoramica sulla serie di accessibilità
 
-Scopri tutto su come rendere accessibili i file di PDF. I Tutorials della serie spaziano dalle nozioni di base sull&#39;assegnazione di tag all&#39;utilizzo dei moduli. Questa serie è ora disponibile nell&#39;Experience League in [formato corso](https://experienceleague.adobe.com/en/courses/acr-pdf-accessibility-essentials).
+Scopri tutto su come rendere accessibili i file di PDF. I Tutorials della serie spaziano dalle nozioni di base sull&#39;assegnazione di tag all&#39;utilizzo dei moduli. Questa serie è ora disponibile nell&#39;Experience League in [formato corso](https://experienceleague.adobe.com/it/courses/acr-pdf-accessibility-essentials).
 
 ## Novità
 
