@@ -11,17 +11,15 @@ feature-set: Document Cloud
 role: User
 source-git-commit: 5b02a6316890f5b322fba3f693ce1cbe322dc669
 workflow-type: tm+mt
-source-wordcount: '49'
+source-wordcount: '52'
 ht-degree: 0%
-
 ---
-
 
 # Scatena esperienze digitali con Adobe Document Cloud {#lab719}
 
 + [Panoramica e introduzione del laboratorio](overview.md)
 + Scatena esperienze digitali con Adobe Document Cloud {#gsd}
-   + [Scatena esperienze digitali con Adobe Document Cloud](gsd.md)
-   + [Esempio 1: scansionare un modulo qualsiasi](scan.md)
-   + [Esempio 2: compilare e firmare i moduli](fillsign.md)
-   + [Ex.3: condivisione dei file PDF e revisione online](review.md)
+  + [Scatena esperienze digitali con Adobe Document Cloud](gsd.md)
+  + [Esempio 1: scansionare un modulo qualsiasi](scan.md)
+  + [Esempio 2: compilare e firmare i moduli](fillsign.md)
+  + [Ex.3: condivisione dei file PDF e revisione online](review.md)
