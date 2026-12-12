@@ -20,6 +20,6 @@ Creazione di flussi di lavoro semplici e facili per la collaborazione sui docume
 
 ## Suggerimento #2 - Collaborazione su documenti (2:03)
 
->[!VIDEO](https://video.tv.adobe.com/v/34509?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509501?captions=ita&quality=12&learn=on&hidetitle=true)
 
 [Passa a Suggerimento #3: proteggere i documenti digitali](protect-digital-documents.md)

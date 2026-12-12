@@ -19,6 +19,6 @@ Tutti dovranno a un certo punto [compilare i moduli](https://www.adobe.com/it/ac
 
 ## Suggerimento #4 - Utilizzare moduli e firme (7:03)
 
->[!VIDEO](https://video.tv.adobe.com/v/34512?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509615?captions=ita&quality=12&learn=on&hidetitle=true)
 
 [Vai a Suggerimento #5: esegui scansione e modifica su dispositivi mobili](scan-and-edit-on-mobile.md)

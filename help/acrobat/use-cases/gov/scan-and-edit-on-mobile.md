@@ -20,4 +20,4 @@ Scopri come utilizzare le app mobili Adobe Scan e Acrobat Reader per lavorare ov
 
 ## Suggerimento #5: analisi e modifica su dispositivi mobili (1:43)
 
->[!VIDEO](https://video.tv.adobe.com/v/34511?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509494?captions=ita&quality=12&learn=on&hidetitle=true)
