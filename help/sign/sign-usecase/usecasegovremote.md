@@ -30,7 +30,7 @@ ht-degree: 0%
 
 Utilizza le firme elettroniche e le conferenze Web insieme per ridurre il tempo necessario per richiedere e proteggere i mandati dei giudici.
 
->[!VIDEO](https://video.tv.adobe.com/v/33813?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509545?captions=ita&quality=12&learn=on&hidetitle=true)
 
 Selezionare questa opzione per scaricare o aprire una ricetta PDF dettagliata per la richiesta di garanzia remota.
 

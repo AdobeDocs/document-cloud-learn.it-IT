@@ -19,6 +19,6 @@ Il primo passo per iniziare a lavorare da qualsiasi luogo è quello di ottenere 
 
 ## Suggerimento #1 - Ottieni gli strumenti (2:59)
 
->[!VIDEO](https://video.tv.adobe.com/v/34290?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509635?captions=ita&quality=12&learn=on&hidetitle=true)
 
 [Vai a Suggerimento #2: collabora ai documenti](collaborate-on-documents.md)

@@ -19,6 +19,6 @@ ht-degree: 10%
 
 ## Suggerimento #3: protezione dei documenti digitali (1:23)
 
->[!VIDEO](https://video.tv.adobe.com/v/34510?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509527?captions=ita&quality=12&learn=on&hidetitle=true)
 
 [Vai a Suggerimento #4: utilizzare moduli e firme](work-with-forms-and-signatures.md)
